@@ -1,0 +1,4 @@
+source="Splunk_login_logs.csv" status="failed"
+| bin _time span=1m
+| stats count AS failed_attempts by _time, source_ip, username
+| where failed_attempts >=5
