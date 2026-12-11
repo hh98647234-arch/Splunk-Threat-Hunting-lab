@@ -46,3 +46,10 @@ the alert was disabled after testing to prevent repeated alerts from historical 
 ## Conclusion 
 successfully detected simulated brute force activity and verified scheduled security alerts using splunk enterprise.
 This project was conduct in a controlled educational lab using sample authentication logs.
+## Project screenshots
+## Brute force detection results
+![Brute force detection](brute-force-detection-result.png)
+## Security alert configuration
+![security alerts](brute-force_alert.png)
+## Sample dataset
+[view authentication logs](splunk_login_logs.csv)
