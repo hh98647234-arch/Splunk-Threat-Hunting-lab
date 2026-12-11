@@ -48,8 +48,8 @@ successfully detected simulated brute force activity and verified scheduled secu
 This project was conduct in a controlled educational lab using sample authentication logs.
 ## Project screenshots
 ## Brute force detection results
-![Brute force detection](brute-force-detection-result.png)
-## Security alert configuration
-![security alerts](brute-force_alert.png)
-## Sample dataset
-[view authentication logs](splunk_login_logs.csv)
+![ Splunk Lab screenshot 1]
+![ Splunk Lab screenshot 2]
+![ Splunk Lab screenshot 3]
+![ Splunk Lab screenshot 4]
+
